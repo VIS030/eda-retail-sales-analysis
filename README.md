@@ -8,7 +8,7 @@ This project analyzes sales transactions to identify:
 - sales and profit trends
 - category and regional performance
 - discount impact on profitability
-- monthly and yearly seasonality patterns
+- monthly and yearly seasonality patterns.
 
 The analysis is designed to be portfolio-ready for GitHub and resume use.
 
